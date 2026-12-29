@@ -1,7 +1,7 @@
+**DO NOTE SHARING FUNCTION IS NO LONGER OPERATIONAL ANYMORE BECAUSE SERVER THAT HOLDS USE's TRANSFER INFORMATION IS DISBALED**
+
 User Guide
 **System Document**
-
-**SHARING FUNCTION IS NO LONGER OPERATIONAL ANYMORE BECAUSE SERVER THAT HOLDS USE's TRANSFER INFORMATION IS DISBALED**
 
 1. Hardware Requirements To ensure the Kemaslah application runs smoothly, the following minimum hardware is required:
 Processor (CPU): Intel Core i5 or AMD Ryzen 5 (Multi-core recommended for background threading).
